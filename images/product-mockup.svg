@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#1e1e1e" rx="15" ry="15"/>
+  
+  <!-- Laptop base -->
+  <rect x="100" y="320" width="400" height="20" rx="5" ry="5" fill="#333"/>
+  
+  <!-- Laptop screen -->
+  <g>
+    <rect x="130" y="120" width="340" height="200" rx="8" ry="8" fill="#111"/>
+    <rect x="140" y="130" width="320" height="180" rx="3" ry="3" fill="#222"/>
+    
+    <!-- Screen content -->
+    <rect x="150" y="140" width="300" height="30" rx="3" ry="3" fill="#333"/>
+    
+    <!-- Logo -->
+    <text x="170" y="162" font-family="Arial" font-size="16" font-weight="bold" fill="#ff7b00">Neon<tspan fill="#fff">Edge</tspan></text>
+    
+    <!-- Menu items -->
+    <rect x="300" y="145" width="130" height="20" rx="3" ry="3" fill="#2a2a2a"/>
+    <circle cx="310" cy="155" r="3" fill="#ff7b00"/>
+    <circle cx="330" cy="155" r="3" fill="#ff7b00"/>
+    <circle cx="350" cy="155" r="3" fill="#ff7b00"/>
+    <circle cx="370" cy="155" r="3" fill="#ff7b00"/>
+    
+    <!-- Dashboard elements -->
+    <rect x="160" y="180" width="120" height="80" rx="5" ry="5" fill="#2a2a2a"/>
+    <polyline points="170,240 190,210 205,225 220,195 240,230" fill="none" stroke="#ff7b00" stroke-width="2"/>
+    <circle cx="190" cy="210" r="3" fill="#ff7b00"/>
+    <circle cx="205" cy="225" r="3" fill="#ff7b00"/>
+    <circle cx="220" cy="195" r="3" fill="#ff7b00"/>
+    
+    <rect x="290" y="180" width="140" height="35" rx="5" ry="5" fill="#2a2a2a"/>
+    <rect x="300" y="190" width="60" height="15" rx="2" ry="2" fill="#333"/>
+    <rect x="370" y="190" width="50" height="15" rx="7" ry="7" fill="#ff7b00"/>
+    
+    <rect x="290" y="225" width="140" height="35" rx="5" ry="5" fill="#2a2a2a"/>
+    <rect x="300" y="235" width="40" height="15" rx="2" ry="2" fill="#333"/>
+    <rect x="350" y="235" width="70" height="15" rx="7" ry="7" fill="#333"/>
+    
+    <rect x="160" y="270" width="270" height="30" rx="5" ry="5" fill="#2a2a2a"/>
+    <rect x="170" y="280" width="50" height="10" rx="2" ry="2" fill="#ff7b00"/>
+    <rect x="230" y="280" width="40" height="10" rx="2" ry="2" fill="#333"/>
+    <rect x="280" y="280" width="40" height="10" rx="2" ry="2" fill="#333"/>
+    <rect x="330" y="280" width="40" height="10" rx="2" ry="2" fill="#333"/>
+    <rect x="380" y="280" width="40" height="10" rx="2" ry="2" fill="#333"/>
+  </g>
+  
+  <!-- Reflection -->
+  <rect x="140" y="130" width="320" height="50" fill="url(#grad)" opacity="0.1"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#fff;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Glow effect -->
+  <rect x="140" y="130" width="320" height="180" rx="3" ry="3" fill="none" stroke="#ff7b00" stroke-width="1" opacity="0.5"/>
+</svg> 
